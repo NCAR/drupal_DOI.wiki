@@ -1,3 +1,5 @@
+[ESIP-Drupal page on this effort]( https://groups.drupal.org/node/471838 )
+
 [ Fields, Functionality, and Priorities (from surveys)](https://docs.google.com/document/d/1ZO2Qe9aDruOCOuAFq5b7hQ4G0iOW_U7DvjkOGj7uv8I/edit#heading=h.m8x5hop125dg)
 
 [Architecture Considerations](https://docs.google.com/document/d/1ysF1M65Sg8MRhFeO706ek66-Es2eMRIfbWBzHjrl-Ds/edit#heading=h.1i0tfonuhww) - July 8th, 2015 
