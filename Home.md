@@ -1,4 +1,4 @@
-[ESIP-Drupal page on this effort]( https://groups.drupal.org/node/471838 )
+[ESIP-Drupal page on Drupal DOI Module development]( https://groups.drupal.org/node/471838 )
 
 [ Fields, Functionality, and Priorities (from surveys)](https://docs.google.com/document/d/1ZO2Qe9aDruOCOuAFq5b7hQ4G0iOW_U7DvjkOGj7uv8I/edit#heading=h.m8x5hop125dg)
 
