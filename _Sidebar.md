@@ -1,5 +1,7 @@
 [Use Cases] (https://github.com/NCAR/drupal_DOI/wiki/Use-Cases)
 
+[Status] (https://github.com/NCAR/drupal_DOI/wiki/Status)
+
 ### Links
 [ESIP-Drupal page on Drupal DOI Module development]( https://groups.drupal.org/node/471838 )
 
