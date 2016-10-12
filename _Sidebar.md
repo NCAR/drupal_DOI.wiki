@@ -1,4 +1,4 @@
-
+[Janine's notes] (https://github.com/NCAR/drupal_DOI/wiki/Janine-notes---not-yet-moved-to-correct-place-in-repo)
 
 ### Project Management
 
