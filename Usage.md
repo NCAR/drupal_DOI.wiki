@@ -1,0 +1,1 @@
+To add a new citation to an Observing Facility, first add a new DOI content type with the DOI, then edit the Observing Facility page and select the DOI from the entity reference field, then go to Structure-> Blocks and configure DOI Display to show up on the Observing Facility page.
