@@ -1,0 +1,1 @@
+Oct 11, 2016 - Created an identifier content type (which currently just has a DOI, but can be expanded to include other metadata, such as the first use paper, later). Added a DOI of type entity reference to the Observing facility content type. 
